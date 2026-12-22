@@ -13,7 +13,7 @@ services:
     restart: unless-stopped
 
   motea:
-    image: ghcr.io/waycaan/motea:${TAG:-v3}
+    image: ghcr.io/waycaan/motea:${TAG:-v5}
     container_name: motea
     ports:
       - "3000:3000"
@@ -28,6 +28,9 @@ services:
       - PASSWORD=motea
       - PRELOAD_NOTES_COUNT=10
       - DISABLE_PASSWORD=false
+      - RECORDINGS_DIR=/app/recordings
+    volumes:
+      - ./recordings:/app/recordings
     restart: unless-stopped
     depends_on:
       - postgres
