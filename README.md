@@ -54,17 +54,17 @@
 > ~~建议使用 Neon 的 **Washington, D.C. (East)** 区域，与 Vercel 主机同区延迟最低。~~
 
 ### Docker 推荐
-一定要先备份！
-一定要先备份！
-一定要先备份！
-改了数据库
+#### 改了数据库,一定要先备份！
+#### 改了数据库,一定要先备份！
+#### 改了数据库,一定要先备份！
+
 ```bash
 # 下载 docker-compose.yml，修改以下参数：
 # PASSWORD=你的密码
 # COOKIE_SECURE=false（局域网）
 # BASE_URL=http://localhost:3000
 
-docker-compose up -d
+docker compose up -d
 ```
 
 如有 SSL 证书，需设置 `COOKIE_SECURE=true`。`这个非常严格，与笔记安全相关`
