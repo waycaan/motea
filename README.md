@@ -27,7 +27,8 @@
 - **版本历史（新增）** — 原版未提供的功能，支持笔记版本回溯与恢复
 - **Markdown 兼容** — 支持标准 Markdown 语法，兼容 Typora 编辑体验
 - **图片链接** — 采用 Markdown 图片链接，可配合图床使用（推荐 [Mazine](https://github.com/waycaan/mazine)）
-
+- **瀑布模板** — 笔记拼接，纯粹觉得好玩，多个笔记瀑布流阅读，子笔记调整顺序。
+- **ASR录音转文字** — （实验性）可以用加上语音转文字功能，也可以仅录音。删除笔记后，录音也会跟随删除。
 ## 致谢
 
 本项目基于 [Notea](https://github.com/notea-org/notea) 重构，UI 设计沿用原版风格。感谢原作者 [qingwei-li](https://github.com/qingwei-li) 和[notea团队](https://github.com/notea-org/notea)开源贡献，是他们创造了这个优雅的项目。
@@ -53,7 +54,10 @@
 > ~~建议使用 Neon 的 **Washington, D.C. (East)** 区域，与 Vercel 主机同区延迟最低。~~
 
 ### Docker 推荐
-
+一定要先备份！
+一定要先备份！
+一定要先备份！
+改了数据库
 ```bash
 # 下载 docker-compose.yml，修改以下参数：
 # PASSWORD=你的密码
@@ -63,7 +67,7 @@
 docker-compose up -d
 ```
 
-如有 SSL 证书，需设置 `COOKIE_SECURE=true`。
+如有 SSL 证书，需设置 `COOKIE_SECURE=true`。`这个非常严格，与笔记安全相关`
 
 ## 技术栈
 
@@ -79,5 +83,4 @@ docker-compose up -d
 基于 [Notea](https://github.com/notea-org/notea) 重构，感谢原作者 qingwei-li 及 notea团队 的开源贡献。
 ---
 改动很大，docker-compose.yml可以直接部署，vercel版本尚未测试，有点想直接改为page来部署（待定），补充了一大堆功能增强，修复了一大堆TS错误，基本上是最终版本。
-有1个bug未修
-1. lexical初始化时，使用中文输入会出现想打恭喜发财，会变成gong`xi`fa`cai，删除后再次输入即可。（这个情况只会出现在刚打开应用时出现，其他情况测试都没有问题），貌似不是IME的问题。影响不大。
+
